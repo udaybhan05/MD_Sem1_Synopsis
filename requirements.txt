@@ -1,0 +1,13 @@
+# Python dependencies for the Ayurveda MD Synopsis project
+# Install with: pip install -r requirements.txt
+
+python-docx        # build/edit the synopsis .docx documents
+python-pptx        # build the presentation .pptx deck
+Pillow             # image processing for slide assets and previews
+lxml               # low-level DOCX/PPTX XML manipulation
+PyMuPDF            # (imported as "fitz") render PDF slides to PNG previews
+
+# External (non-pip) requirement:
+#   LibreOffice provides the "soffice" command used to convert DOCX -> PDF.
+#   macOS:  brew install --cask libreoffice
+#   Ubuntu: sudo apt-get install libreoffice

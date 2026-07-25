@@ -1,8 +1,24 @@
 # Ayurveda MD Synopsis Project Context
 
-Last updated: 2026-05-04
+Last updated: 2026-07-25
 
 This file preserves the working context for the MD Ayurveda synopsis project so the work can be continued on a new system without losing decisions, version history, or formatting assumptions.
+
+## How to Start on a New System
+
+This project is now a git repository hosted at
+`https://github.com/udaybhan05/MD_Sem1_Synopsis.git`.
+
+See [`README.md`](README.md) for the full, step‑by‑step new‑system setup (clone, create `.venv`,
+`pip install -r requirements.txt`, install LibreOffice, and regenerate the DOCX/PPTX outputs).
+
+Latest working files as of 2026-07-25:
+
+- `Synopsis_Murvadya_Churna_Pandu_Roga25_July_V2.docx` / `.pdf` — current latest synopsis version.
+- `Synopsis_Murvadya_Churna_Pandu_Roga25_July.docx` / `.pdf` — previous 25 July version.
+- `Pandu_Roga_Murvadya_Churna_Synopsis_Presentation_25July.pptx` — latest presentation.
+
+Git workflow: do work on a feature branch and open a Pull Request into `main`.
 
 ## Project Topic
 
@@ -342,7 +358,7 @@ Critical content tokens to verify:
 - `python-docx` has been used for DOCX edits.
 - `soffice` / LibreOffice has been used for DOCX-to-PDF verification.
 - Direct DOCX XML replacement was needed once to correct guide-name spelling across hidden XML.
-- The workspace is not a git repository as of the last known state.
+- The workspace is now a git repository (remote: `github.com/udaybhan05/MD_Sem1_Synopsis`). Python deps are pinned in `requirements.txt`.
 
 ## Current Recommendation
 
